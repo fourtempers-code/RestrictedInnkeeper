@@ -1,0 +1,4 @@
+* text=auto eol=lf
+addon/RestrictedGuildInnkeeper/** -text
+*.png binary
+*.tga binary

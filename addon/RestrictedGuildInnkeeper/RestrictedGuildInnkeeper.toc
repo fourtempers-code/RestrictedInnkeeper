@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: RestrictedInnkeeper
+## Notes: Restricted guild dashboard, roster, and optional recipe sharing. Open with /restrictedinnkeeper.
+## Version: 1.2.1-beta.1
+## SavedVariables: RestrictedCraftingDB
+
+Records.lua
+Eligibility.lua
+Sync.lua
+Scanner.lua
+InnkeeperGuild.lua
+RosterCapture.lua
+Presence.lua
+InnkeeperUI.lua
+InnkeeperSettings.lua
+InnkeeperPages.lua
+Main.lua
