@@ -1,5 +1,9 @@
 # RestrictedInnkeeper Changelog
 
+## Corrected first Beta candidate — local review only
+
+This review build adds an express free personal-use permission for official unmodified releases, preserves the separate Nedyar MIT permissions and Restricted branding protections, and clarifies how the owner's approved collector may observe guild characters whose players never install the addon. The Privacy Notice also explains what uninstalling means for previously stored observations. Addon behavior is unchanged. The review manifest remains 1.2.1-beta.1 while the final release version awaits approval.
+
 ## 1.2.1-beta.1
 
 First Beta prepared for addon-manager distribution. Gameplay and Lua are carried forward byte for byte from 1.2.0-rc.5. This version adds distribution, install, and privacy documentation. It targets WoW Forever 1.60.1, interface 16001, and upgrades in place using the existing folder and account save. The first Beta is on the 1.2.1 line so it sorts after 1.2.0-rc.5.

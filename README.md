@@ -18,6 +18,10 @@ From Professions & Crafting, enable sharing on each character you want to list. 
 
 See the [Privacy Notice](PRIVACY.md) for local guild records, recipe exchanges, roster review, and the optional owner collector.
 
+## License
+
+RestrictedInnkeeper is free of charge for personal use. Restricted-owned material is All Rights Reserved with express permission to download, install, use, back up, reinstall, and update official unmodified releases for personal gameplay. The guild emblem and branding are separately reserved. Nedyar's applicable MIT permissions are preserved. [License and Attribution](LICENSE.md)
+
 ## Interface previews
 
 These previews use the simulated client and synthetic fixtures. [Overview](.previews/overview-simulated.png) · [Guild Roster](.previews/roster-simulated.png) · [Professions & Crafting](.previews/crafting-simulated.png)
