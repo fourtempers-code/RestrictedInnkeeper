@@ -320,13 +320,13 @@ if arg[5] then
     assert(priorRecipes[1].recipes[1].id == 100 and file.upload.eligibleGuids[playerId])
 
     local upgraded, upgradedState, upgradedEnv = client(file)
-    assert(upgraded.AddonVersion() == "1.2.1-beta.1" and upgraded.prefix == previous.prefix)
+    assert(upgraded.AddonVersion() == "1.2.1-beta.2" and upgraded.prefix == previous.prefix)
     assert(upgraded.Own().sharing and upgraded.Own().professions[1].recipes[1].id == 100)
     assert(not upgradedState.named.RestrictedInnkeeperMinimapButton:IsShown())
     assert(upgraded.UISettings().minimapAngle == 147)
     assert(not upgraded.Presence.Active() and file.presenceCollectorEnabled ~= true)
     upgradedEnv.SlashCmdList.RESTRICTEDINNKEEPER("version")
-    assert(upgradedState.printed[#upgradedState.printed] == "RestrictedInnkeeper 1.2.1-beta.1")
+    assert(upgradedState.printed[#upgradedState.printed] == "RestrictedInnkeeper 1.2.1-beta.2")
     upgradedState.fire("PLAYER_LOGOUT")
     assert(file.upload.eligibleGuids[playerId])
 

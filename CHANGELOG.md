@@ -1,8 +1,8 @@
 # RestrictedInnkeeper Changelog
 
-## Corrected first Beta candidate — local review only
+## 1.2.1-beta.2
 
-This review build adds an express free personal-use permission for official unmodified releases, preserves the separate Nedyar MIT permissions and Restricted branding protections, and clarifies how the owner's approved collector may observe guild characters whose players never install the addon. The Privacy Notice also explains what uninstalling means for previously stored observations. Addon behavior is unchanged. The review manifest remains 1.2.1-beta.1 while the final release version awaits approval.
+First Beta selected for public distribution, based on 1.2.0-rc.5. The 11 Lua files and two emblem textures are unchanged from RC5. The release uses the corrected free personal-use license for official unmodified releases and retains the Nedyar MIT notice and separate protection for Restricted branding. The Privacy Notice explains who can upload presence observations, which guild characters can be observed, indefinite retention, and the effect of uninstalling. The addon folder, account save, and guild crafting protocol are preserved.
 
 ## 1.2.1-beta.1
 

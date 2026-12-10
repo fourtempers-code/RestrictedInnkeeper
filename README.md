@@ -4,7 +4,7 @@ RestrictedInnkeeper gives the Restricted Alliance guild a single in-game window 
 
 **Compatibility**
 
-World of Warcraft: Forever 1.60.1, interface 16001. The current package is 1.2.1-beta.1. It has no required addon dependencies. Ordinary members can use all in-game features available to their guild character without Restricted Sync, website sign-in, or Battle.net authorization.
+World of Warcraft: Forever 1.60.1, interface 16001. The prepared first Beta is 1.2.1-beta.2. It has no required addon dependencies. Ordinary members can use all in-game features available to their guild character without Restricted Sync, website sign-in, or Battle.net authorization.
 
 The addon activates only after the game confirms the current character in Restricted. A matching guild name alone is insufficient. The game must report the configured Guild Club ID and a valid self-member record. Guild access is checked again when the game reports a membership or character change.
 

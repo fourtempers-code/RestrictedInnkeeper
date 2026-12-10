@@ -1,5 +1,7 @@
 # Installation and Updates
 
+The first public Beta candidate is **1.2.1-beta.2**. When installing that approved build, use the attachment `RestrictedInnkeeper-1.2.1-beta.2-forever.zip` and check that `/restrictedinnkeeper version` reports `1.2.1-beta.2`.
+
 Choose the **World of Warcraft: Forever** installation in your addon manager. The expected addon path is `<Forever installation>/Interface/AddOns/RestrictedGuildInnkeeper/RestrictedGuildInnkeeper.toc`. Select the client in WowUp rather than assuming the game folder name. Do not rename the addon folder.
 
 ## WowUp with GitHub or WowUp Hub
